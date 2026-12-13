@@ -1,7 +1,7 @@
 // Único arquivo a editar para reutilizar o projeto com outro cliente.
 // Valores entre [colchetes] são placeholders: links de contato só aparecem quando preenchidos.
 export const site = {
-  nome: '[NOME DO ADVOGADO OU ESCRITÓRIO]',
+  nome: 'Antônio Oliveira',
   oab: '[OAB/UF E NÚMERO]',
   cidade: '[CIDADE/UF]',
   frase: 'Orientação jurídica com clareza, atenção a cada situação e linguagem que você entende.',
@@ -27,12 +27,23 @@ export const site = {
 
   // Foto: coloque o arquivo em /public e informe o caminho (ex.: '/foto-profissional.webp').
   // Exporte em 800 × 1000 px (retrato 4:5); se mudar a proporção, ajuste as medidas abaixo.
-  foto: '[CAMINHO DA FOTO, ex.: /foto-profissional.webp]',
-  fotoLargura: 800,
-  fotoAltura: 1000,
+  // FOTO DE EXEMPLO (banco de imagens, Unsplash): substitua pela foto real do profissional.
+  foto: 'https://images.unsplash.com/photo-1662104935762-707db0439ecd?fm=jpg&q=75&w=1200&h=1500&fit=crop&crop=faces,edges&auto=format',
+  fotoLargura: 1200,
+  fotoAltura: 1500,
+
+  // Textos da primeira dobra (os rótulos do lado direito vêm das áreas de atuação).
+  hero: {
+    rotulos: ['Advocacia', 'Atendimento personalizado', 'Consultoria jurídica'],
+    apoio: 'Atendimento próximo, linguagem clara e orientação para cada caso.',
+    assinatura: 'Advocacia',
+    cartao: ['Entre em contato', 'e conte o seu caso:'],
+    cartaoPrefixo: 'Agende',
+    cartaoScript: 'Conversa',
+  },
 
   seo: {
-    titulo: '[NOME] | Advogado em [CIDADE/UF]',
+    titulo: 'Antônio Oliveira | Advogado em [CIDADE/UF]',
     descricao: 'Atendimento jurídico em [CIDADE/UF]. Conheça as áreas de atuação e entre em contato pelo WhatsApp ou e-mail.',
     url: '[URL DO SITE, ex.: https://www.exemplo.com.br]',
     imagem: '/og-image.jpg', // 1200 × 630 px em /public

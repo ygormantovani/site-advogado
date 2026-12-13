@@ -38,3 +38,10 @@ Sem foto, a primeira dobra usa um painel tipográfico com as iniciais e a seçã
 - Frase da primeira dobra e descrição do site (`seo`).
 - Se houver título de especialização, inclua apenas com comprovação.
 - Conformidade com as regras de publicidade da advocacia (Código de Ética e Provimento 205/2021 do Conselho Federal da OAB).
+
+## Primeira dobra (hero)
+
+- Layout dividido marfim/verde com foto central; textos em `site.hero` e `site.areas` (`src/data/site.js`).
+- A foto atual é de banco de imagens (exemplo): troque `site.foto` pela foto real do profissional antes de publicar.
+- O número em script ("áreas de atuação") é a quantidade de itens em `site.areas`.
+- Fontes do hero: Bodoni Moda, Pinyon Script, Alex Brush e Plus Jakarta Sans.
